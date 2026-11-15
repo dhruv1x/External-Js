@@ -49,7 +49,7 @@ const streamMap = {
     poster: ""
   },
   "S3": {
-    url: "https://stream-through-spark.lovable.app/api/proxy?u=https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/hdntl=exp=1794567618~acl=%2f*~id=019dea22-ea80-4ba3-9ca4-6651a7c2d7e8~data=hdntl~hmac=b844af7b150daa40b69c8260594dc924569c0ba73b51aa4361cf08fdb4210b01/master_3500.m3u8",
+    url: "https://stream-through-spark.lovable.app/api/proxy?u=https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1794745008~acl=/*~id=44453595857604037581434819442978~hmac=1c3bd2122a36dfd3131b76515e4a0dcd995d99a29f448f7fc8cf021e935960e8",
     poster: ""
   },
   "U5": {
